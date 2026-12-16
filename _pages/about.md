@@ -45,7 +45,8 @@ My goal is to become a uniquely recognized expert in side-channel analysis, so t
 - **Codeword Masking Can Be Harmful Under Replay Attacks on HQC**  
   **Jaeho Jeon**, Yongseong Park, Jaeyeon Lee, Suseong Lee, Donghyen Kim, Young-Sik Kim  
   *International Conference on the Theory and Application of Cryptology and Information Security (**ASIACRYPT 2026**)*  
-  [[ePrint 2026/071]](https://eprint.iacr.org/2026/071)
+  [[ePrint 2026/071]](https://eprint.iacr.org/2026/071) [[slides]](files/ASIACRYPT2026_slides.pdf)  
+  News (in Korean): [[Maeil Business (매일경제)]](https://www.mk.co.kr/news/it/12233971) [[ETNews (전자신문)]](https://www.etnews.com/20261214000291) [[Pressian (프레시안)]](https://www.pressian.com/pages/articles/2026121413290532716) [[Daekyung Ilbo (대경일보)]](https://www.dkilbo.com/news/articleView.html?idxno=564402)
 
 # 🎖 Honors and Awards
 - *2026.10*, **2026 National Cryptography Contest (국가암호공모전)**, Category B: Cryptographic Technology Application and Utilization (암호 기술 응용 및 활용 분야). Two papers awarded: [\[photo\]](images/award_ncc2026.jpg)
