@@ -45,7 +45,7 @@ My goal is to become a uniquely recognized expert in side-channel analysis, so t
 - **Codeword Masking Can Be Harmful Under Replay Attacks on HQC**  
   **Jaeho Jeon**, Yongseong Park, Jaeyeon Lee, Suseong Lee, Donghyen Kim, Young-Sik Kim  
   *International Conference on the Theory and Application of Cryptology and Information Security (**ASIACRYPT 2026**)*  
-  [[ePrint 2026/071]](https://eprint.iacr.org/2026/071) [[slides]](files/ASIACRYPT2026_slides.pdf)  
+  [[ePrint 2026/071]](https://eprint.iacr.org/2026/071) [[slides]](files/ASIACRYPT2026_slides.pdf) [[code]](https://github.com/my-rooftop/codeword_masking_can_be_harmful)  
   News (in Korean): [[Maeil Business (매일경제)]](https://www.mk.co.kr/news/it/12233971) [[ETNews (전자신문)]](https://www.etnews.com/20261214000291) [[Pressian (프레시안)]](https://www.pressian.com/pages/articles/2026121413290532716) [[Daekyung Ilbo (대경일보)]](https://www.dkilbo.com/news/articleView.html?idxno=564402)
 
 # 🎖 Honors and Awards
